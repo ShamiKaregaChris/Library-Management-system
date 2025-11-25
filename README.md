@@ -1,3 +1,8 @@
+# Project Overview
+Library management system that demonstrates advanced PL/SQL programming concepts including collections, records, and GOTO statements for efficient book inventory management, member operations, and fine processing.
+
+
+
 # Library-Management-system
  #   Members table
 CREATE TABLE members (
